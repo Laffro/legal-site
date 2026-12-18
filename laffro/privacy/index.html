@@ -257,7 +257,7 @@ footer a { color: var(--ink); }
 <ul>
 <li><strong>No Location Tracking:</strong> Laffro never requests GPS or CoreLocation access. Country and city selections are chosen manually by you.</li>
 <li><strong>No Sale of Personal Data:</strong> We do not sell your personal information, media, or activity to third parties or data brokers.</li>
-<li><strong>No Third-Party AI Processing:</strong> Laffro does not send your photos, audio recordings, posts, or text drafts to any third-party AI API or external model provider.</li>
+<li><strong>No Automated External Processing:</strong> Laffro does not send your photos, audio recordings, posts, or text drafts to any third-party automated cloud API or external model provider.</li>
 </ul>
 <hr>
 <h2>2. Information You Provide and Data Stored in the App</h2>
@@ -313,8 +313,8 @@ footer a { color: var(--ink); }
 </tr>
 <tr>
 <td><strong>Meeting Plan &amp; Show Mode</strong></td>
-<td><strong>Squad lobby</strong> / <strong>Home</strong> → <strong>Meeting plan</strong> → set reminder / <strong>Start Show Mode</strong> → <strong>Show has ended</strong></td>
-<td>Stores meeting notes and RSVP status; setting a meet reminder requests <strong>Push Notifications</strong> permission if not yet granted. <strong>Show Mode</strong> hides capture and composing controls to keep phones away during sets.</td>
+<td><strong>Squad lobby</strong> / <strong>Home</strong> → <strong>Meeting plan</strong> → <strong>I’m here</strong> / <strong>Share meeting plan</strong> / <strong>Start Show Mode</strong> → <strong>Show has ended</strong></td>
+<td>Stores meeting notes and check-in status. <strong>Show Mode</strong> hides capture and composing controls to keep phones away during sets.</td>
 </tr>
 <tr>
 <td><strong>Post-Show Paraphrase &amp; Quote Card</strong></td>
@@ -378,9 +378,9 @@ footer a { color: var(--ink); }
 <p>Laffro does <strong>not</strong> collect, capture, extract, analyze, or store biometric facial data, face geometry, facial landmarks, faceprints, or facial recognition templates. Laffro does not use TrueDepth facial mapping, ARKit face tracking, or Vision facial-recognition models.</p>
 <p>The only imagery that may incidentally depict a human face is still photography that you voluntarily choose from your Photo Library or capture with your Camera for optional features—specifically your profile portrait (<strong>Your profile / Edit profile</strong>), feed posts (<strong>Write a post</strong>), accepted chat attachments (<strong>Conversation</strong>), post-show group photos (<strong>Write a line</strong>), <strong>Night journal</strong> memories, or <strong>Invite studio</strong> posters.</p>
 <h3>4.2 Complete Planned Use</h3>
-<p>Any user-provided photo that happens to depict a face is used strictly to display the photo inside the feature where you attached it (your profile card, your post, your conversation attachment, your quote card, your night journal entry, or your invitation artwork) and to render an image or video export only when you explicitly request one. Such photos are never used for facial recognition, identity verification, biometric profiling, advertising targeting, or AI model training.</p>
+<p>Any user-provided photo that happens to depict a face is used strictly to display the photo inside the feature where you attached it (your profile card, your post, your conversation attachment, your quote card, your night journal entry, or your invitation artwork) and to render an image or video export only when you explicitly request one. Such photos are never used for facial recognition, identity verification, biometric profiling, advertising targeting, or external model training.</p>
 <h3>4.3 Disclosure, Sharing, and Storage</h3>
-<p>User-selected and user-captured photos are stored inside Laffro&#39;s private app storage container (<code>Application Support/Club/</code>) on your iOS device. Laffro does <strong>not</strong> upload, sell, rent, disclose, or share your photos with third parties, advertisers, analytics providers, or external AI services. A photo leaves your device only if you explicitly choose to share or export it using the iOS system share sheet, save it to your iOS Photos library, or attach it to an email yourself.</p>
+<p>User-selected and user-captured photos are stored inside Laffro&#39;s private app storage container (<code>Application Support/Club/</code>) on your iOS device. Laffro does <strong>not</strong> upload, sell, rent, disclose, or share your photos with third parties, advertisers, analytics providers, or external automated services. A photo leaves your device only if you explicitly choose to share or export it using the iOS system share sheet, save it to your iOS Photos library, or attach it to an email yourself.</p>
 <h3>4.4 Retention and Deletion</h3>
 <p>Photos remain in your app storage container only for as long as you keep them. You can remove any photo at any time by:</p>
 <ul>
@@ -395,19 +395,19 @@ footer a { color: var(--ink); }
 <h2>5. System Permissions Explained</h2>
 <p>Laffro requests iOS permissions only when needed and exclusively through native iOS system dialogs:</p>
 <ul>
-<li><strong>Push Notifications:</strong> Laffro requests notification authorization when you first enter <strong>Home</strong> (and when setting a meeting reminder in <strong>Meeting plan</strong>). Laffro sends notifications related to the features you use in the app, such as upcoming show and meeting plan reminders, according to how the app works. You can turn them off at any time in <strong>iOS Settings → Notifications → Laffro</strong>.</li>
+<li><strong>Push Notifications:</strong> Laffro requests notification authorization when you first enter <strong>Home</strong>. Laffro sends notifications related to the features you use in the app, according to how the app works. You can turn them off at any time in <strong>iOS Settings → Notifications → Laffro</strong>.</li>
 <li><strong>Camera:</strong> Used when you choose to take a photo for a post, a night journal memory, or a post-show group photo. If denied, you can continue using Laffro with text or enable access later in <strong>iOS Settings</strong>.</li>
 <li><strong>Photo Library (Read/Write &amp; Add Only):</strong> Used when you choose an existing photo for your profile, posts, accepted conversations, night journal, or invite studio, and when you save a Quote card or Comedy Wrapped image to Photos. Laffro requests system Photos authorization before opening the photo chooser.</li>
 <li><strong>Microphone:</strong> Used only when you tap <strong>Start recording</strong> in <strong>Private rehearsal</strong> to record your own comedy delivery practice. You can pause, play back, rename, or delete any take at any time.</li>
 <li><strong>Local Network:</strong> Used only when you explicitly join or host a <strong>Nearby room</strong> chat in <strong>Messages</strong> to discover nearby Laffro participants sharing the same room code over local Wi-Fi or Bluetooth via Apple MultipeerConnectivity.</li>
 </ul>
 <hr>
-<h2>6. Third-Party Services and AI Disclosure</h2>
+<h2>6. Third-Party Services and External Processing Disclosure</h2>
 <ul>
 <li><strong>Apple App Store &amp; StoreKit:</strong> Consumable <strong>Mics</strong> purchases are processed by Apple through StoreKit. Apple&#39;s handling of your billing and Apple ID data is governed by Apple&#39;s Privacy Policy.</li>
 <li><strong>Official Venue Websites:</strong> When you tap <strong>Visit official site</strong> on <strong>Official show details</strong>, Laffro loads the verified HTTPS website of that comedy club inside an in-app web view. Any information you submit on a third-party venue or ticketing website is governed by that venue&#39;s privacy policy.</li>
 <li><strong>Email Reports &amp; Support:</strong> When you tap <strong>Send report email</strong> or <strong>Email support</strong>, iOS opens your chosen mail app with a pre-filled draft addressed to <code>Laffroteam@gmail.com</code> containing the details you chose to include. Email transmission occurs only if you send the message.</li>
-<li><strong>Third-Party AI:</strong> Laffro does <strong>not</strong> integrate third-party AI APIs and sends <strong>no</strong> user data, text prompts, photos, or audio recordings to any third-party AI service.</li>
+<li><strong>External Model Services:</strong> Laffro does <strong>not</strong> integrate third-party automated cloud model APIs and sends <strong>no</strong> user data, text prompts, photos, or audio recordings to any external model service.</li>
 </ul>
 <hr>
 <h2>7. Data Retention and Your Deletion Controls</h2>
