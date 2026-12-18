@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>User Support — Laffro</title>
+  <style>
+:root {
+  --ink: #171D3C;
+  --ink-soft: #3D4363;
+  --paper: #FAF6EC;
+  --card: #FFFDF7;
+  --yellow: #FFDB62;
+  --coral: #FF6046;
+  --mint: #9FE5D0;
+  --lilac: #C3B6FF;
+  --line: #DED9CE;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+.topbar {
+  background: var(--ink);
+  color: #FFFDF7;
+  border-bottom: 4px solid var(--yellow);
+}
+.topbar-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 18px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: -0.04em;
+  color: #FFFDF7;
+  text-decoration: none;
+}
+.brand span { color: var(--coral); font-style: normal; }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+nav a {
+  color: #FFFDF7;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 253, 247, 0.24);
+}
+nav a.active {
+  background: var(--yellow);
+  color: var(--ink);
+  border-color: var(--yellow);
+}
+nav a:hover {
+  border-color: var(--yellow);
+}
+.hero {
+  background: linear-gradient(180deg, #FFF3BE 0%, var(--paper) 100%);
+  border-bottom: 1px solid var(--line);
+}
+.hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 28px 20px 22px;
+}
+.eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink);
+  background: var(--yellow);
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1.5px solid var(--ink);
+  margin-bottom: 10px;
+}
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.hero p {
+  margin: 0;
+  color: var(--ink-soft);
+  max-width: 66ch;
+}
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px 20px 56px;
+}
+article {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  padding: 24px 22px;
+  box-shadow: 0 6px 24px rgba(23, 29, 60, 0.05);
+}
+article h1:first-child { display: none; }
+article h2 {
+  margin: 30px 0 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 21px;
+  line-height: 1.25;
+  color: var(--ink);
+}
+article h2:first-of-type {
+  margin-top: 4px;
+  padding-top: 0;
+  border-top: none;
+}
+article h3 {
+  margin: 22px 0 8px;
+  font-size: 17px;
+  color: var(--ink);
+}
+article p { margin: 0 0 14px; }
+article ul, article ol {
+  margin: 0 0 16px;
+  padding-left: 22px;
+}
+article li { margin-bottom: 6px; }
+article a {
+  color: #C83E28;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+article code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+  background: #F3EEE1;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+article blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  border-left: 4px solid var(--coral);
+  background: #FFF7EE;
+  border-radius: 0 10px 10px 0;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 16px 0 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 540px;
+}
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+}
+thead th {
+  background: #F4EFE3;
+  font-weight: 700;
+  color: var(--ink);
+}
+tbody tr:last-child td { border-bottom: none; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin-top: 8px;
+}
+.doc-card {
+  display: block;
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  padding: 20px;
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: 0 4px 0 var(--ink);
+  transition: transform 0.12s ease;
+}
+.doc-card:hover { transform: translateY(-2px); }
+.doc-card h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+.doc-card p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+footer {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px 36px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+footer a { color: var(--ink); }
+@media (max-width: 600px) {
+  .hero h1 { font-size: 26px; }
+  article { padding: 18px 16px; }
+}
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../">laffro<span>.</span></a>
+      <nav aria-label="Legal navigation"><a href="../terms/">Terms of Service</a><a href="../privacy/">Privacy Policy</a><a href="../support/" class="active">User Support</a></nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">Help Center</span>
+      <h1>User Support</h1>
+      <p>Answers for common questions, safety reporting, and how to reach the Laffro team.</p>
+    </div>
+  </section>
+  <main>
+    <article><h1>Laffro User Support</h1>
+<p><strong>Last Updated:</strong> December 18, 2026<br><strong>App Name:</strong> Laffro<br><strong>Bundle Identifier:</strong> <code>com.laffro.esach</code><br><strong>Support Email:</strong> <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a></p>
+<hr>
+<h2>How We Can Help</h2>
+<p>Welcome to <strong>Laffro User Support</strong>. Whether you need help setting up your comedy night squad, managing your Mics purchases, adjusting device permissions, or reporting inappropriate activity, you can find quick answers below or reach our team directly by email.</p>
+<ul>
+<li><strong>Direct Support &amp; Safety Contact:</strong> <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a></li>
+<li><strong>Moderation Response Time:</strong> Reports of objectionable content or abusive behavior are reviewed and acted upon <strong>within 24 hours</strong>.</li>
+</ul>
+<hr>
+<h2>Common Help Topics</h2>
+<h3>1. Getting Started and Switching Countries or Languages</h3>
+<ul>
+<li><strong>First-Time Setup:</strong> On the Welcome screen, tap <strong>Try it now</strong>, create your profile in <strong>Your profile · 1 of 2</strong>, confirm <strong>I am 18 or older</strong>, choose your country, open <strong>Read the Terms</strong>, check <strong>I have read and accept the Terms</strong>, and tap <strong>Explore shows</strong>.</li>
+<li><strong>Changing Country:</strong> Tap the country button in the top bar of <strong>Home</strong>, or go to <strong>Me → Settings &amp; safety → Change country</strong> to switch between United States, United Kingdom, Netherlands, and United Arab Emirates.</li>
+<li><strong>Changing Language:</strong> Tap the globe icon on the Welcome screen, or go to <strong>Me → Settings &amp; safety → Language</strong> to choose Follow system, English (US), English (UK), Français, or العربية (with full RTL layout).</li>
+</ul>
+<h3>2. Creating and Joining Squads</h3>
+<ul>
+<li><strong>Find a Squad:</strong> Open <strong>Home → Find pals</strong> or the <strong>Squads</strong> tab to filter shows by date, open spots, or open-mic format.</li>
+<li><strong>Start a Squad:</strong> Tap <strong>Start a squad</strong> (or <strong>Create a squad</strong>), choose a venue, enter showtime details, and select seats &amp; visibility. Your first <strong>2 squad creations</strong> in a rolling 7-day window are free; additional creations cost <strong>3 Mics</strong>. Expanding an open-mic squad to 5–6 spots costs <strong>4 Mics</strong>, and <strong>Pin squad</strong> for 24 hours costs <strong>6 Mics</strong>.</li>
+<li><strong>Official Venue Tickets:</strong> Laffro does not sell event tickets. Open <strong>Official show details → Visit official site</strong> from any squad lobby to check tickets and entry requirements directly with the venue.</li>
+</ul>
+<h3>3. Mics and In-App Purchases</h3>
+<ul>
+<li><strong>Buying Mics:</strong> Tap your balance badge or go to <strong>Me → Get Mics</strong> to view the available consumable packs (<strong>Velvet Seat</strong> through <strong>Velvet District</strong>), processed securely via Apple App Store.</li>
+<li><strong>Store Loading Issue:</strong> If products appear temporarily unavailable, check your internet connection and Apple ID settings in the App Store, then leave <strong>Get Mics</strong> and reopen it a moment later.</li>
+<li><strong>Refund Requests:</strong> Apple handles all App Store billing and refunds. To request a refund for an accidental purchase, visit <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> using the Apple ID used for the purchase.</li>
+</ul>
+<h3>4. Camera, Photo Library, Microphone, Notifications, and Local Network</h3>
+<p>Laffro only asks for iOS permissions when you use a feature that needs them:</p>
+<ul>
+<li><strong>Camera / Photo Library:</strong> Used for attaching photos in <strong>Edit profile</strong>, <strong>Write a post</strong>, <strong>Conversation</strong>, <strong>Night journal</strong>, <strong>Write a line</strong>, and <strong>Invite studio</strong>, and for saving <strong>Quote card</strong> or <strong>Comedy Wrapped</strong> artwork to Photos.</li>
+<li><strong>Microphone:</strong> Used when tapping <strong>Start recording</strong> in <strong>Private rehearsal</strong>.</li>
+<li><strong>Push Notifications:</strong> Used for notifications related to the features you use in the app, such as upcoming show and meeting plan reminders.</li>
+<li><strong>Local Network:</strong> Used when joining a <strong>Nearby room</strong> chat in <strong>Messages</strong> with a shared room code.</li>
+</ul>
+<p>If you previously declined a permission and want to enable or change it later, open <strong>iOS Settings → Laffro</strong> and update the permission there.</p>
+<h3>5. Reporting Inappropriate Content or Abusive Users</h3>
+<p>Laffro maintains zero tolerance for objectionable content and abusive behavior:</p>
+<ul>
+<li><strong>In-App Controls:</strong> Tap the menu (<code>⋯</code>) on any post, conversation, or profile to <strong>Remove from feed</strong>, <strong>Block</strong> the author, or <strong>Report</strong> the content.</li>
+<li><strong>Submitting a Report:</strong> Choose a reason and tap <strong>Submit report</strong>. The content is immediately removed from your view, the author is blocked, and you receive a reference number with an option to tap <strong>Send report email</strong> to notify <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a>.</li>
+<li><strong>Direct Safety Email:</strong> You can also email <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a> directly with any report reference or description. Our team responds and takes moderation action within <strong>24 hours</strong>.</li>
+</ul>
+<h3>6. Ending a Session or Deleting All Data</h3>
+<ul>
+<li><strong>End Session:</strong> Go to <strong>Me → Settings &amp; safety → End Session</strong> to return to the Welcome screen while keeping your profile, saved nights, and Mics balance ready for next time.</li>
+<li><strong>Delete All Data:</strong> Go to <strong>Me → Settings &amp; safety → Delete All Data</strong> and confirm the prompt to permanently erase your profile, media files, posts, messages, rehearsals, activity, and Mics balance. This action cannot be undone.</li>
+</ul>
+<hr>
+<h2>Contact the Laffro Team</h2>
+<p>If you still need assistance, please email us and include your iOS version, device model, and a brief description of what happened (or your report reference number for safety issues):</p>
+<ul>
+<li><strong>Support Email:</strong> <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a></li>
+</ul>
+<hr>
+<h2>Related Legal Documents</h2>
+<ul>
+<li><a href="../terms/">Terms of Service</a></li>
+<li><a href="../privacy/">Privacy Policy</a></li>
+</ul>
+</article>
+  </main>
+  <footer>
+    <span>Laffro (Bundle ID: <code>com.laffro.esach</code>)</span>
+    <span>Contact: <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a></span>
+  </footer>
+</body>
+</html>

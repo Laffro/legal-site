@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Service — Laffro</title>
+  <style>
+:root {
+  --ink: #171D3C;
+  --ink-soft: #3D4363;
+  --paper: #FAF6EC;
+  --card: #FFFDF7;
+  --yellow: #FFDB62;
+  --coral: #FF6046;
+  --mint: #9FE5D0;
+  --lilac: #C3B6FF;
+  --line: #DED9CE;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+.topbar {
+  background: var(--ink);
+  color: #FFFDF7;
+  border-bottom: 4px solid var(--yellow);
+}
+.topbar-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 18px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: -0.04em;
+  color: #FFFDF7;
+  text-decoration: none;
+}
+.brand span { color: var(--coral); font-style: normal; }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+nav a {
+  color: #FFFDF7;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 253, 247, 0.24);
+}
+nav a.active {
+  background: var(--yellow);
+  color: var(--ink);
+  border-color: var(--yellow);
+}
+nav a:hover {
+  border-color: var(--yellow);
+}
+.hero {
+  background: linear-gradient(180deg, #FFF3BE 0%, var(--paper) 100%);
+  border-bottom: 1px solid var(--line);
+}
+.hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 28px 20px 22px;
+}
+.eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink);
+  background: var(--yellow);
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1.5px solid var(--ink);
+  margin-bottom: 10px;
+}
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.hero p {
+  margin: 0;
+  color: var(--ink-soft);
+  max-width: 66ch;
+}
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px 20px 56px;
+}
+article {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  padding: 24px 22px;
+  box-shadow: 0 6px 24px rgba(23, 29, 60, 0.05);
+}
+article h1:first-child { display: none; }
+article h2 {
+  margin: 30px 0 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 21px;
+  line-height: 1.25;
+  color: var(--ink);
+}
+article h2:first-of-type {
+  margin-top: 4px;
+  padding-top: 0;
+  border-top: none;
+}
+article h3 {
+  margin: 22px 0 8px;
+  font-size: 17px;
+  color: var(--ink);
+}
+article p { margin: 0 0 14px; }
+article ul, article ol {
+  margin: 0 0 16px;
+  padding-left: 22px;
+}
+article li { margin-bottom: 6px; }
+article a {
+  color: #C83E28;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+article code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+  background: #F3EEE1;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+article blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  border-left: 4px solid var(--coral);
+  background: #FFF7EE;
+  border-radius: 0 10px 10px 0;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 16px 0 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 540px;
+}
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+}
+thead th {
+  background: #F4EFE3;
+  font-weight: 700;
+  color: var(--ink);
+}
+tbody tr:last-child td { border-bottom: none; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin-top: 8px;
+}
+.doc-card {
+  display: block;
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  padding: 20px;
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: 0 4px 0 var(--ink);
+  transition: transform 0.12s ease;
+}
+.doc-card:hover { transform: translateY(-2px); }
+.doc-card h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+.doc-card p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+footer {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px 36px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+footer a { color: var(--ink); }
+@media (max-width: 600px) {
+  .hero h1 { font-size: 26px; }
+  article { padding: 18px 16px; }
+}
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../">laffro<span>.</span></a>
+      <nav aria-label="Legal navigation"><a href="../terms/" class="active">Terms of Service</a><a href="../privacy/">Privacy Policy</a><a href="../support/">User Support</a></nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">Legal</span>
+      <h1>Terms of Service</h1>
+      <p>Rules for attending stand-up nights, forming squads, sharing paraphrases, and using Mics in Laffro.</p>
+    </div>
+  </section>
+  <main>
+    <article><h1>Laffro Terms of Service</h1>
+<p><strong>Last Updated:</strong> December 18, 2026<br><strong>App Name:</strong> Laffro<br><strong>Bundle Identifier:</strong> <code>com.laffro.esach</code><br><strong>Contact Email:</strong> <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a></p>
+<hr>
+<h2>1. Acceptance of Terms</h2>
+<p>By tapping <strong>Try it now</strong>, completing <strong>Your profile · 1 of 2</strong> and <strong>Your preferences · 2 of 2</strong>, confirming <strong>I am 18 or older</strong>, opening <strong>Read the Terms</strong>, checking <strong>I have read and accept the Terms</strong>, and tapping <strong>Explore shows</strong>, you agree to these Terms of Service (&quot;Terms&quot;) and our <a href="../privacy/">Privacy Policy</a>. If you do not agree to these Terms, do not use Laffro.</p>
+<hr>
+<h2>2. Eligibility and Venue Age Rules</h2>
+<ul>
+<li><strong>18+ Requirement:</strong> Laffro is strictly for adults aged <strong>18 years or older</strong>. You must confirm that you are at least 18 during initial setup before accessing the app.</li>
+<li><strong>21+ Venues:</strong> Certain comedy clubs and touring venues listed in Laffro require attendees to be <strong>21 years or older</strong>. When joining or creating a squad for a 21+ venue, you must provide separate age self-attestation and verify entry requirements directly with the venue before attending.</li>
+<li><strong>Regional Selection:</strong> You manually choose your country catalog (United States, United Kingdom, Netherlands, or United Arab Emirates) and optional city filters. Certain features such as Roast night follow regional availability rules (United States, United Kingdom, and Netherlands).</li>
+</ul>
+<hr>
+<h2>3. Description of the Laffro Service</h2>
+<p>Laffro helps adults discover stand-up comedy clubs and shows, form small outing squads, plan meeting details, stay phone-free during performances, capture short paraphrased quote cards, record private comedy rehearsals, and connect with fellow comedy fans. Core features include:</p>
+<ul>
+<li><strong>Show Discovery &amp; Squads:</strong> Browse curated venues across supported countries, search dates and venues, join open squads, or start a new squad (standard squads of 2–4 people; open-mic squads of 2–6 people).</li>
+<li><strong>Show Night Flow:</strong> Coordinate via <strong>Squad messages</strong> and <strong>Meeting plan</strong>, enter <strong>Show Mode</strong> (&quot;Phones away. No recording.&quot;), write a short attendee paraphrase (<strong>Write a line</strong>), generate a <strong>Quote card</strong>, and <strong>Rate the night</strong>.</li>
+<li><strong>Social &amp; Planning Tools:</strong> Share posts and comments in <strong>From the room</strong>, exchange <strong>Messages</strong> and <strong>Requests</strong>, join nearby room chats using a shared room code, run pass-the-phone <strong>Crew vote</strong> sessions, maintain a <strong>Night journal</strong>, design posters or video invitations in <strong>Invite studio</strong>, and review personal recaps in <strong>Comedy Wrapped</strong> and <strong>My lines</strong>.</li>
+<li><strong>Practice &amp; Community Tools:</strong> Participate in text-only <strong>Writing circles</strong>, record private audio takes in <strong>Private rehearsal</strong>, and organize <strong>Comedy Crew</strong> outings and <strong>Crew calendar</strong> plans.</li>
+</ul>
+<hr>
+<h2>4. Sessions, Your Profile, and Data Deletion</h2>
+<ul>
+<li><strong>Starting a Session:</strong> Laffro uses a quick profile setup rather than password credentials. On first use, tap <strong>Try it now</strong>, set up your display name, mascot or photo, optional gender preference, country, comedy tastes, and Terms acceptance, then tap <strong>Explore shows</strong>.</li>
+<li><strong>End Session:</strong> You can close your active session at any time via <strong>Settings → End Session</strong>. Ending a session returns you to the Welcome screen while retaining your profile, Mics balance, and saved activity for when you tap <strong>Try it now</strong> again.</li>
+<li><strong>Delete All Data:</strong> You can permanently erase your profile, saved media, activity, posts, messages, rehearsals, and Mics balance at any time via <strong>Settings → Delete All Data</strong>. Deletion cannot be undone. Removing data from Laffro does not retract copies of photos, quote cards, audio, or invitations that you previously exported or shared with other people.</li>
+</ul>
+<hr>
+<h2>5. Community Standards, User-Generated Content (UGC), and Zero Tolerance EULA</h2>
+<p>Laffro enforces <strong>zero tolerance for objectionable content and abusive users</strong>. By publishing posts, comments, display names, squad titles, messages, nearby room chats, quote lines, writing circle drafts, roast entries, or invitations, you agree to follow these rules:</p>
+<h3>5.1 Prohibited Content and Behavior</h3>
+<p>You must not post, share, or transmit content that:</p>
+<ul>
+<li>Constitutes harassment, hate speech, threats, bullying, defamation, or personal attacks;</li>
+<li>Contains sexually explicit, pornographic, or violent material;</li>
+<li>Promotes scams, spam, unauthorized solicitation, or illegal activity;</li>
+<li>Encourages or distributes unauthorized audio/video recordings or verbatim transcripts of a comedian&#39;s copyrighted set;</li>
+<li>Causes targeted cultural or religious offense, or involves underage participation;</li>
+<li>Impersonates another person, performer, or venue.</li>
+</ul>
+<h3>5.2 Content Filtering and Pre-Publish Confirmation</h3>
+<p>Laffro applies automated keyword and phrasing checks across posts, comments, display names, messages, nearby room packets, quote paraphrases, writing circle submissions (including suspected set-transcript checks), roast submissions, crew votes, and invitations. Publishing a post requires confirming our community rules in the <strong>Review post</strong> confirmation prompt.</p>
+<h3>5.3 User Safety Controls (Hide, Remove, Block, Report)</h3>
+<p>You have immediate control over what appears in your Laffro experience:</p>
+<ul>
+<li><strong>Remove from feed:</strong> Open the content menu (<code>⋯</code>) on any post and tap <strong>Remove from feed</strong> to immediately hide that post.</li>
+<li><strong>Delete your own content:</strong> Open the menu on your own post or comment and select <strong>Delete post</strong> (or delete comment) to remove it immediately.</li>
+<li><strong>Block abusive users:</strong> Open the menu on a post, conversation, profile, or nearby room participant and select <strong>Block</strong> to immediately hide all content and messages from that author.</li>
+<li><strong>Report content:</strong> Tap <strong>Report</strong> from a post, squad chat, message thread, profile, writing circle, roast, or verified takedown screen, select a reason, and tap <strong>Submit report</strong>. Reporting immediately removes the reported content from your view, blocks the author, pauses an active roast when applicable, generates a report reference code, and lets you send the report via <strong>Send report email</strong> to <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a>.</li>
+</ul>
+<h3>5.4 24-Hour Moderation Response Policy</h3>
+<p>Our moderation team monitors <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a> and acts on reports of objectionable content or abusive behavior <strong>within 24 hours</strong> by reviewing the report, removing offending content, and ejecting offending users. You can also reach us directly in-app via <strong>Settings → User Support</strong>, <strong>Settings → Report inappropriate activity</strong>, or <strong>Friends &amp; profile → Support email</strong>.</p>
+<hr>
+<h2>6. Intellectual Property, Comedy Etiquette, and Official Venue Links</h2>
+<ul>
+<li><strong>Jokes Belong to Comedians:</strong> Live comedy material belongs to its creators. During performances, keep phones away in <strong>Show Mode</strong> and never record a show. Attendee quote cards are limited to short, original paraphrases of up to 120 characters and carry the attribution: <em>&quot;Paraphrased by attendees. Jokes belong to the comedians.&quot;</em></li>
+<li><strong>Your Content:</strong> You retain ownership of the original posts, photos, journal entries, invitations, and rehearsal recordings you create. You are responsible for ensuring your content does not infringe third-party copyrights or privacy rights.</li>
+<li><strong>Official Venue and Ticket Links:</strong> Laffro does not sell show tickets. Official venue and tour links are restricted to verified HTTPS venue domains and open through an in-app confirmation step (<strong>Official show details → Visit official site</strong>). Tickets, pricing, age checks, and venue policies are governed solely by the official venue or ticketing operator.</li>
+<li><strong>App Ownership:</strong> The Laffro name, artwork, mascots, layout, and software are owned by Laffro and protected by applicable intellectual property laws.</li>
+</ul>
+<hr>
+<h2>7. Virtual Currency (Mics) and In-App Purchases</h2>
+<ul>
+<li><strong>Consumable Packs:</strong> Laffro offers optional consumable virtual credits called <strong>Mics</strong> through <strong>Get Mics</strong>, processed exclusively via Apple In-App Purchase (StoreKit):<ul>
+<li><strong>Velvet Seat</strong> — $0.99 USD</li>
+<li><strong>Velvet Pair</strong> — $2.99 USD</li>
+<li><strong>Velvet Row</strong> — $6.99 USD</li>
+<li><strong>Velvet Block</strong> — $9.99 USD</li>
+<li><strong>Velvet Circle</strong> — $19.99 USD</li>
+<li><strong>Velvet House</strong> — $49.99 USD</li>
+<li><strong>Velvet District</strong> — $99.99 USD</li>
+</ul>
+</li>
+<li><strong>How Mics Are Used:</strong> You may spend Mics inside Laffro for:<ol>
+<li>Creating a 3rd or additional squad within a rolling 7-day period (the first 2 squad creations each week are free; additional creations cost <strong>3 Mics</strong>);</li>
+<li>Expanding an open-mic squad to 5 or 6 spots (<strong>4 Mics</strong>);</li>
+<li>Pinning a squad via <strong>Pin squad</strong> for 24 hours (<strong>6 Mics</strong>);</li>
+<li>Unlocking an alternate <strong>Quote card</strong> style (<strong>2 Mics</strong>).</li>
+</ol>
+</li>
+<li><strong>Important Limits:</strong> Mics have no real-world monetary value, cannot be transferred, exchanged for cash, or used to purchase show tickets, eligibility, or user rankings.</li>
+<li><strong>Billing &amp; Refunds:</strong> All payments are billed to your Apple ID and governed by Apple&#39;s App Store terms. Because Mics are consumable digital items, purchases are non-refundable except as required by applicable law or granted directly by Apple through <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Consumable Mics are not restorable after they have been consumed or permanently removed via <strong>Delete All Data</strong>.</li>
+</ul>
+<hr>
+<h2>8. Disclaimers and Limitation of Liability</h2>
+<ul>
+<li>Laffro is provided on an <strong>&quot;as is&quot;</strong> and <strong>&quot;as available&quot;</strong> basis without warranties of any kind, whether express or implied, including implied warranties of merchantability, fitness for a particular purpose, or non-infringement.</li>
+<li>Venue schedules, show listings, and club descriptions are provided for planning convenience; always confirm final showtimes, availability, and entry rules on the official venue website.</li>
+<li>You are solely responsible for your interactions and in-person meetups at comedy clubs. Always use common sense and meet in public venues.</li>
+<li>To the maximum extent permitted by law, Laffro and its developers shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of data, profits, or goodwill arising from your use of the app or attendance at third-party venues.</li>
+</ul>
+<hr>
+<h2>9. Termination and Changes to These Terms</h2>
+<p>We may update these Terms from time to time to reflect changes in Laffro&#39;s features or legal requirements. The &quot;Last Updated&quot; date at the top indicates the latest revision. Continued use of Laffro after changes take effect constitutes acceptance of the revised Terms. We reserve the right to restrict access or remove content that violates Section 5 of these Terms.</p>
+<hr>
+<h2>10. Contact Us</h2>
+<p>For questions about these Terms, safety concerns, or takedown requests, contact the Laffro team:</p>
+<ul>
+<li><strong>Email:</strong> <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a></li>
+<li><strong>Support Center:</strong> <a href="../support/">User Support</a></li>
+<li><strong>Privacy Information:</strong> <a href="../privacy/">Privacy Policy</a></li>
+</ul>
+</article>
+  </main>
+  <footer>
+    <span>Laffro (Bundle ID: <code>com.laffro.esach</code>)</span>
+    <span>Contact: <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a></span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laffro — Legal &amp; Support</title>
+  <style>
+:root {
+  --ink: #171D3C;
+  --ink-soft: #3D4363;
+  --paper: #FAF6EC;
+  --card: #FFFDF7;
+  --yellow: #FFDB62;
+  --coral: #FF6046;
+  --mint: #9FE5D0;
+  --lilac: #C3B6FF;
+  --line: #DED9CE;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+.topbar {
+  background: var(--ink);
+  color: #FFFDF7;
+  border-bottom: 4px solid var(--yellow);
+}
+.topbar-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 18px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: -0.04em;
+  color: #FFFDF7;
+  text-decoration: none;
+}
+.brand span { color: var(--coral); font-style: normal; }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+nav a {
+  color: #FFFDF7;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 253, 247, 0.24);
+}
+nav a.active {
+  background: var(--yellow);
+  color: var(--ink);
+  border-color: var(--yellow);
+}
+nav a:hover {
+  border-color: var(--yellow);
+}
+.hero {
+  background: linear-gradient(180deg, #FFF3BE 0%, var(--paper) 100%);
+  border-bottom: 1px solid var(--line);
+}
+.hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 28px 20px 22px;
+}
+.eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink);
+  background: var(--yellow);
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1.5px solid var(--ink);
+  margin-bottom: 10px;
+}
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.hero p {
+  margin: 0;
+  color: var(--ink-soft);
+  max-width: 66ch;
+}
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px 20px 56px;
+}
+article {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  padding: 24px 22px;
+  box-shadow: 0 6px 24px rgba(23, 29, 60, 0.05);
+}
+article h1:first-child { display: none; }
+article h2 {
+  margin: 30px 0 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 21px;
+  line-height: 1.25;
+  color: var(--ink);
+}
+article h2:first-of-type {
+  margin-top: 4px;
+  padding-top: 0;
+  border-top: none;
+}
+article h3 {
+  margin: 22px 0 8px;
+  font-size: 17px;
+  color: var(--ink);
+}
+article p { margin: 0 0 14px; }
+article ul, article ol {
+  margin: 0 0 16px;
+  padding-left: 22px;
+}
+article li { margin-bottom: 6px; }
+article a {
+  color: #C83E28;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+article code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+  background: #F3EEE1;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+article blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  border-left: 4px solid var(--coral);
+  background: #FFF7EE;
+  border-radius: 0 10px 10px 0;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 16px 0 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 540px;
+}
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+}
+thead th {
+  background: #F4EFE3;
+  font-weight: 700;
+  color: var(--ink);
+}
+tbody tr:last-child td { border-bottom: none; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin-top: 8px;
+}
+.doc-card {
+  display: block;
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  padding: 20px;
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: 0 4px 0 var(--ink);
+  transition: transform 0.12s ease;
+}
+.doc-card:hover { transform: translateY(-2px); }
+.doc-card h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+.doc-card p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+footer {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px 36px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+footer a { color: var(--ink); }
+@media (max-width: 600px) {
+  .hero h1 { font-size: 26px; }
+  article { padding: 18px 16px; }
+}
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./">laffro<span>.</span></a>
+      <nav aria-label="Legal navigation">
+        <a href="./laffro/terms/">Terms of Service</a>
+        <a href="./laffro/privacy/">Privacy Policy</a>
+        <a href="./laffro/support/">User Support</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">Laffro Documentation</span>
+      <h1>Legal &amp; Support Center</h1>
+      <p>Official Terms of Service, Privacy Policy, and User Support resources for the Laffro iOS app.</p>
+    </div>
+  </section>
+  <main>
+    <div class="cards">
+      <a class="doc-card" href="./laffro/terms/">
+        <h2>Terms of Service</h2>
+        <p>Rules for attending stand-up nights, forming squads, sharing paraphrases, and using Mics in Laffro.</p>
+      </a>
+      <a class="doc-card" href="./laffro/privacy/">
+        <h2>Privacy Policy</h2>
+        <p>How Laffro handles your profile, permissions, media, purchases, safety reports, and data deletion.</p>
+      </a>
+      <a class="doc-card" href="./laffro/support/">
+        <h2>User Support</h2>
+        <p>Answers for common questions, safety reporting, and how to reach the Laffro team.</p>
+      </a></div>
+  </main>
+  <footer>
+    <span>Laffro (Bundle ID: <code>com.laffro.esach</code>)</span>
+    <span>Contact: <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a></span>
+  </footer>
+</body>
+</html>

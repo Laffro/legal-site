@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Laffro</title>
+  <style>
+:root {
+  --ink: #171D3C;
+  --ink-soft: #3D4363;
+  --paper: #FAF6EC;
+  --card: #FFFDF7;
+  --yellow: #FFDB62;
+  --coral: #FF6046;
+  --mint: #9FE5D0;
+  --lilac: #C3B6FF;
+  --line: #DED9CE;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+.topbar {
+  background: var(--ink);
+  color: #FFFDF7;
+  border-bottom: 4px solid var(--yellow);
+}
+.topbar-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 18px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: -0.04em;
+  color: #FFFDF7;
+  text-decoration: none;
+}
+.brand span { color: var(--coral); font-style: normal; }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+nav a {
+  color: #FFFDF7;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 253, 247, 0.24);
+}
+nav a.active {
+  background: var(--yellow);
+  color: var(--ink);
+  border-color: var(--yellow);
+}
+nav a:hover {
+  border-color: var(--yellow);
+}
+.hero {
+  background: linear-gradient(180deg, #FFF3BE 0%, var(--paper) 100%);
+  border-bottom: 1px solid var(--line);
+}
+.hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 28px 20px 22px;
+}
+.eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink);
+  background: var(--yellow);
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1.5px solid var(--ink);
+  margin-bottom: 10px;
+}
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.hero p {
+  margin: 0;
+  color: var(--ink-soft);
+  max-width: 66ch;
+}
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px 20px 56px;
+}
+article {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  padding: 24px 22px;
+  box-shadow: 0 6px 24px rgba(23, 29, 60, 0.05);
+}
+article h1:first-child { display: none; }
+article h2 {
+  margin: 30px 0 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 21px;
+  line-height: 1.25;
+  color: var(--ink);
+}
+article h2:first-of-type {
+  margin-top: 4px;
+  padding-top: 0;
+  border-top: none;
+}
+article h3 {
+  margin: 22px 0 8px;
+  font-size: 17px;
+  color: var(--ink);
+}
+article p { margin: 0 0 14px; }
+article ul, article ol {
+  margin: 0 0 16px;
+  padding-left: 22px;
+}
+article li { margin-bottom: 6px; }
+article a {
+  color: #C83E28;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+article code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+  background: #F3EEE1;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+article blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  border-left: 4px solid var(--coral);
+  background: #FFF7EE;
+  border-radius: 0 10px 10px 0;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 16px 0 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 540px;
+}
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+}
+thead th {
+  background: #F4EFE3;
+  font-weight: 700;
+  color: var(--ink);
+}
+tbody tr:last-child td { border-bottom: none; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin-top: 8px;
+}
+.doc-card {
+  display: block;
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  padding: 20px;
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: 0 4px 0 var(--ink);
+  transition: transform 0.12s ease;
+}
+.doc-card:hover { transform: translateY(-2px); }
+.doc-card h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+.doc-card p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+footer {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px 36px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+footer a { color: var(--ink); }
+@media (max-width: 600px) {
+  .hero h1 { font-size: 26px; }
+  article { padding: 18px 16px; }
+}
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../">laffro<span>.</span></a>
+      <nav aria-label="Legal navigation"><a href="../terms/">Terms of Service</a><a href="../privacy/" class="active">Privacy Policy</a><a href="../support/">User Support</a></nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">Privacy</span>
+      <h1>Privacy Policy</h1>
+      <p>How Laffro handles your profile, permissions, media, purchases, safety reports, and data deletion.</p>
+    </div>
+  </section>
+  <main>
+    <article><h1>Laffro Privacy Policy</h1>
+<p><strong>Last Updated:</strong> December 18, 2026<br><strong>App Name:</strong> Laffro<br><strong>Bundle Identifier:</strong> <code>com.laffro.esach</code><br><strong>Contact Email:</strong> <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a></p>
+<hr>
+<h2>1. Overview</h2>
+<p>This Privacy Policy explains how <strong>Laffro</strong> (<code>com.laffro.esach</code>) collects, uses, stores, protects, and lets you delete your information when you use the Laffro iOS application. By using Laffro, you agree to the practices described in this policy and our <a href="../terms/">Terms of Service</a>.</p>
+<p>We respect your privacy:</p>
+<ul>
+<li><strong>No Location Tracking:</strong> Laffro never requests GPS or CoreLocation access. Country and city selections are chosen manually by you.</li>
+<li><strong>No Sale of Personal Data:</strong> We do not sell your personal information, media, or activity to third parties or data brokers.</li>
+<li><strong>No Third-Party AI Processing:</strong> Laffro does not send your photos, audio recordings, posts, or text drafts to any third-party AI API or external model provider.</li>
+</ul>
+<hr>
+<h2>2. Information You Provide and Data Stored in the App</h2>
+<p>Depending on the features you choose to use, Laffro processes and stores the following categories of information:</p>
+<ul>
+<li><strong>Profile &amp; Preferences:</strong> Display name, selected mascot or optional profile photo, optional gender preference (defaults to <em>&quot;Prefer not to say&quot;</em>), squad visibility eligibility (<em>Open</em>, <em>Women-only</em>, or <em>Men-only</em>), selected country (US, GB, NL, or AE), preferred app language (English US, English UK, French, Arabic, or System), appearance mode (Light or Dark), and comedy taste tags.</li>
+<li><strong>Shows, Squads &amp; Planning Data:</strong> Squads you create or join, saved shows, meeting plans, attendance votes, night ratings, crew rosters, crew calendar RSVPs, pass-the-phone crew votes, and night checklist items.</li>
+<li><strong>User-Generated Content &amp; Media:</strong> Posts, comments, applause/saved post flags, direct and squad messages, paraphrase quote lines and quote cards, night journal entries, invite studio poster/video drafts, writing circle text drafts, roast entries, optional still photos you attach, and private rehearsal audio recordings.</li>
+<li><strong>Safety &amp; Moderation Records:</strong> Hidden post IDs, blocked author lists, blocked nearby-room participant IDs, and report records (target, reason, optional details, and report reference number).</li>
+<li><strong>Purchases &amp; Mics Balance:</strong> Your consumable <strong>Mics</strong> balance and verified Apple StoreKit transaction identifiers used to prevent duplicate crediting. Apple handles all payment card and billing information; Laffro never receives or stores your payment card details.</li>
+<li><strong>Nearby Room Identifier:</strong> When you choose to enter a nearby room chat, Laffro derives a salted cryptographic peer tag and room key from a random device identifier and the room code you enter so nearby participants on the same local network can exchange encrypted room messages.</li>
+</ul>
+<hr>
+<h2>3. Complete Feature Paths</h2>
+<p>The table below maps every major user-facing flow in Laffro to the data it processes and any iOS system permission it triggers.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Flow / Area</th>
+<th>In-App Tap Path</th>
+<th>Data Processed &amp; System Permissions</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Welcome &amp; Legal</strong></td>
+<td>Welcome → <strong>Terms of Service</strong> / <strong>Privacy Policy</strong> / language globe</td>
+<td>Opens deployed legal documents inside an in-app <code>WKWebView</code>; stores chosen app language preference.</td>
+</tr>
+<tr>
+<td><strong>First-Run Profile Setup</strong></td>
+<td>Welcome → <strong>Try it now</strong> → <strong>Your profile · 1 of 2</strong> → pick mascot or <strong>Choose a photo</strong> → enter <strong>Display name</strong> &amp; <strong>Gender</strong> → <strong>Continue</strong></td>
+<td>Validates display name (1–36 characters, filtered); tapping <strong>Choose a photo</strong> triggers <strong>Photo Library</strong> (<code>readWrite</code>) permission; stores profile details and optional cropped avatar image.</td>
+</tr>
+<tr>
+<td><strong>Eligibility &amp; Preferences</strong></td>
+<td><strong>Your preferences · 2 of 2</strong> → check <strong>I am 18 or older</strong> → choose <strong>Country</strong> &amp; <strong>Comedy tastes</strong> → <strong>Read the Terms</strong> → check <strong>I have read and accept the Terms</strong> → <strong>Explore shows</strong></td>
+<td>Opens Terms in-app via <code>WKWebView</code>, records age/Terms completion, country, and taste tags, and opens the main tabs.</td>
+</tr>
+<tr>
+<td><strong>Home &amp; Notifications</strong></td>
+<td>First appearance of <strong>Home</strong> tab</td>
+<td>Triggers the iOS <strong>Push Notifications</strong> system authorization dialog automatically. Displays country-scoped shows, portals, venue gallery, and community feed.</td>
+</tr>
+<tr>
+<td><strong>Show Discovery &amp; Squad Creation</strong></td>
+<td><strong>Home</strong> (<strong>Find shows</strong> / <strong>Find pals</strong> / <strong>Start a squad</strong>) or <strong>Squads</strong> → <strong>Pick a club</strong> → <strong>Showtime</strong> → <strong>Seats &amp; visibility</strong> → <strong>Create squad</strong> → <strong>Squad lobby</strong></td>
+<td>Validates venue, 45-day date window, verified HTTPS official link, squad capacity, 21+ self-attestation when required, and Mics cost (free for first 2 squads/week; 3 Mics thereafter; +4 Mics for 5–6 open-mic seats).</td>
+</tr>
+<tr>
+<td><strong>Squad Lobby, Pinning &amp; Official Links</strong></td>
+<td><strong>Squad lobby</strong> → <strong>Pin squad</strong> / <strong>Official show details</strong> → <strong>Visit official site</strong> / <strong>Edit showtime</strong></td>
+<td>Deducts 6 Mics for a 24-hour pin when confirmed. Opens verified official venue HTTPS pages inside an in-app <code>WKWebView</code> after host preview.</td>
+</tr>
+<tr>
+<td><strong>Meeting Plan &amp; Show Mode</strong></td>
+<td><strong>Squad lobby</strong> / <strong>Home</strong> → <strong>Meeting plan</strong> → set reminder / <strong>Start Show Mode</strong> → <strong>Show has ended</strong></td>
+<td>Stores meeting notes and RSVP status; setting a meet reminder requests <strong>Push Notifications</strong> permission if not yet granted. <strong>Show Mode</strong> hides capture and composing controls to keep phones away during sets.</td>
+</tr>
+<tr>
+<td><strong>Post-Show Paraphrase &amp; Quote Card</strong></td>
+<td><strong>Write a line</strong> → enter paraphrase (≤120 chars) + optional <strong>Take a group photo</strong> → <strong>Save line</strong> → <strong>Quote card</strong> → switch style / save image → <strong>Rate the night</strong></td>
+<td>Tapping <strong>Take a group photo</strong> triggers <strong>Camera</strong> permission (or <strong>Photo Library</strong> when camera is unavailable). Unlocking alternate quote styling spends 2 Mics. Saving the card image to Photos triggers <strong>Photo Library (Add Only)</strong> permission. <strong>Rate the night</strong> saves private tags and optional friend connections.</td>
+</tr>
+<tr>
+<td><strong>Feed Posts &amp; Comments</strong></td>
+<td><strong>Home</strong> (<strong>From the room</strong>) → <strong>Write a post</strong> → <strong>Choose Photo</strong> / take photo → <strong>Review post</strong> → <strong>Publish post</strong> → <strong>Post</strong> → <strong>Send comment</strong></td>
+<td>Attaching a photo triggers <strong>Photo Library</strong> (<code>readWrite</code>) or <strong>Camera</strong> permission. Filters post (≤500 chars) and comment (≤240 chars) text; stores applause, bookmarks, posts, and comments.</td>
+</tr>
+<tr>
+<td><strong>Content Moderation &amp; Safety</strong></td>
+<td>Post / Conversation / Profile / Writing circle / Roast <code>⋯</code> menu → <strong>Remove from feed</strong> / <strong>Delete post</strong> / <strong>Block</strong> / <strong>Report</strong> → <strong>Submit report</strong> → <strong>Send report email</strong></td>
+<td>Immediately hides reported items, removes own posts, or blocks authors. Submitting a report generates a reference ID and optionally opens your Mail app addressed to <code>Laffroteam@gmail.com</code> with target, reason, and details (no email is sent automatically without your action).</td>
+</tr>
+<tr>
+<td><strong>Messages, Requests &amp; Nearby Room</strong></td>
+<td><strong>Messages</strong> → <strong>Conversation</strong> / <strong>Squad messages</strong> / <strong>Requests</strong> / <strong>Nearby room</strong></td>
+<td>Sends text (≤360 chars), stickers, show shares, or photos (<strong>Photo Library</strong> <code>readWrite</code> permission in accepted threads). Entering a <strong>Nearby room</strong> triggers iOS <strong>Local Network</strong> (<code>_laffro-room._tcp</code>) permission via Apple MultipeerConnectivity to exchange encrypted room messages with nearby participants sharing the same room code.</td>
+</tr>
+<tr>
+<td><strong>Crew Vote, Crew Calendar &amp; Roast</strong></td>
+<td><strong>Home</strong> / <strong>Me</strong> → <strong>Crew vote</strong> / <strong>Comedy Crew</strong> → <strong>Crew calendar</strong> / <strong>Roast night</strong></td>
+<td>Stores pass-the-phone crew ballots, roster, local RSVP plans, and consent-scoped roast entries (paused immediately on report).</td>
+</tr>
+<tr>
+<td><strong>Night Journal</strong></td>
+<td><strong>Me</strong> → <strong>Night journal</strong> → create/edit entry → add photo</td>
+<td>Attaching a photo triggers <strong>Camera</strong> or <strong>Photo Library</strong> (<code>readWrite</code>) permission; stores journal notes, photos, and card exports.</td>
+</tr>
+<tr>
+<td><strong>Invite Studio</strong></td>
+<td><strong>Home</strong> / <strong>Me</strong> → <strong>Invite studio</strong> → add photo / customize / export</td>
+<td>Selecting a background photo triggers <strong>Photo Library</strong> (<code>readWrite</code>) permission; renders poster images or invitation videos that you may preview or export via the iOS share sheet.</td>
+</tr>
+<tr>
+<td><strong>Writing Circles &amp; Private Rehearsal</strong></td>
+<td><strong>Messages</strong> / <strong>Comedy Crew</strong> → <strong>Writing circles</strong> → <strong>Private rehearsal</strong> → <strong>Start recording</strong> / <strong>Choose audio</strong></td>
+<td>Text-only writing circles apply character and transcript filters. Tapping <strong>Start recording</strong> triggers <strong>Microphone</strong> permission to record, review, adjust playback speed, loop, rename, share, or delete rehearsal takes.</td>
+</tr>
+<tr>
+<td><strong>Comedy Wrapped &amp; My Lines</strong></td>
+<td><strong>Me</strong> → <strong>Comedy Wrapped</strong> / <strong>My lines</strong></td>
+<td>Compiles personal show count and saved lines from your stored records; saving Wrapped artwork to Photos triggers <strong>Photo Library (Add Only)</strong> permission.</td>
+</tr>
+<tr>
+<td><strong>In-App Purchases (Get Mics)</strong></td>
+<td><strong>Me</strong> / Wallet button / Spend prompt → <strong>Get Mics</strong> → select pack → <strong>Confirm purchase</strong></td>
+<td>Queries Apple StoreKit 2 products on entry, completes payment with Apple, verifies the transaction, credits your Mics balance once per transaction ID, and displays locked USD prices.</td>
+</tr>
+<tr>
+<td><strong>Settings, Support, Session &amp; Deletion</strong></td>
+<td><strong>Me</strong> → <strong>Settings &amp; safety</strong> → <strong>Language</strong> / <strong>Change country</strong> / <strong>Appearance</strong> / <strong>Terms of Service</strong> / <strong>Privacy Policy</strong> / <strong>User Support</strong> / <strong>Report inappropriate activity</strong> / <strong>End Session</strong> / <strong>Delete All Data</strong></td>
+<td>Opens Terms, Privacy, and Support inside an in-app <code>WKWebView</code>. <strong>End Session</strong> clears the active session flag and returns to Welcome. <strong>Delete All Data</strong> wipes all user-owned data, media, pending notifications, and Mics balance, then returns to Welcome.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>4. Facial Data</h2>
+<h3>4.1 What Facial Data Is Collected</h3>
+<p>Laffro does <strong>not</strong> collect, capture, extract, analyze, or store biometric facial data, face geometry, facial landmarks, faceprints, or facial recognition templates. Laffro does not use TrueDepth facial mapping, ARKit face tracking, or Vision facial-recognition models.</p>
+<p>The only imagery that may incidentally depict a human face is still photography that you voluntarily choose from your Photo Library or capture with your Camera for optional features—specifically your profile portrait (<strong>Your profile / Edit profile</strong>), feed posts (<strong>Write a post</strong>), accepted chat attachments (<strong>Conversation</strong>), post-show group photos (<strong>Write a line</strong>), <strong>Night journal</strong> memories, or <strong>Invite studio</strong> posters.</p>
+<h3>4.2 Complete Planned Use</h3>
+<p>Any user-provided photo that happens to depict a face is used strictly to display the photo inside the feature where you attached it (your profile card, your post, your conversation attachment, your quote card, your night journal entry, or your invitation artwork) and to render an image or video export only when you explicitly request one. Such photos are never used for facial recognition, identity verification, biometric profiling, advertising targeting, or AI model training.</p>
+<h3>4.3 Disclosure, Sharing, and Storage</h3>
+<p>User-selected and user-captured photos are stored inside Laffro&#39;s private app storage container (<code>Application Support/Club/</code>) on your iOS device. Laffro does <strong>not</strong> upload, sell, rent, disclose, or share your photos with third parties, advertisers, analytics providers, or external AI services. A photo leaves your device only if you explicitly choose to share or export it using the iOS system share sheet, save it to your iOS Photos library, or attach it to an email yourself.</p>
+<h3>4.4 Retention and Deletion</h3>
+<p>Photos remain in your app storage container only for as long as you keep them. You can remove any photo at any time by:</p>
+<ul>
+<li>Tapping <strong>Delete photo</strong> on a draft before publishing;</li>
+<li>Switching back to a mascot avatar in <strong>Friends &amp; profile → Edit profile</strong> (which removes the previous custom photo file);</li>
+<li>Deleting an individual post (<strong>Delete post</strong>), journal entry, or invitation draft; or</li>
+<li>Using <strong>Settings → Delete All Data</strong>, which immediately and permanently deletes all user-owned photos, profile data, media files, and app records.</li>
+</ul>
+<h3>4.5 Complete Policy Reference</h3>
+<p><strong>Section 4 (Sections 4.1 through 4.5) of this Privacy Policy</strong> provides Laffro&#39;s complete explanation of all practices regarding the collection, planned use, disclosure, sharing, storage, and retention of facial data and imagery that may depict a face.</p>
+<hr>
+<h2>5. System Permissions Explained</h2>
+<p>Laffro requests iOS permissions only when needed and exclusively through native iOS system dialogs:</p>
+<ul>
+<li><strong>Push Notifications:</strong> Laffro requests notification authorization when you first enter <strong>Home</strong> (and when setting a meeting reminder in <strong>Meeting plan</strong>). Laffro sends notifications related to the features you use in the app, such as upcoming show and meeting plan reminders, according to how the app works. You can turn them off at any time in <strong>iOS Settings → Notifications → Laffro</strong>.</li>
+<li><strong>Camera:</strong> Used when you choose to take a photo for a post, a night journal memory, or a post-show group photo. If denied, you can continue using Laffro with text or enable access later in <strong>iOS Settings</strong>.</li>
+<li><strong>Photo Library (Read/Write &amp; Add Only):</strong> Used when you choose an existing photo for your profile, posts, accepted conversations, night journal, or invite studio, and when you save a Quote card or Comedy Wrapped image to Photos. Laffro requests system Photos authorization before opening the photo chooser.</li>
+<li><strong>Microphone:</strong> Used only when you tap <strong>Start recording</strong> in <strong>Private rehearsal</strong> to record your own comedy delivery practice. You can pause, play back, rename, or delete any take at any time.</li>
+<li><strong>Local Network:</strong> Used only when you explicitly join or host a <strong>Nearby room</strong> chat in <strong>Messages</strong> to discover nearby Laffro participants sharing the same room code over local Wi-Fi or Bluetooth via Apple MultipeerConnectivity.</li>
+</ul>
+<hr>
+<h2>6. Third-Party Services and AI Disclosure</h2>
+<ul>
+<li><strong>Apple App Store &amp; StoreKit:</strong> Consumable <strong>Mics</strong> purchases are processed by Apple through StoreKit. Apple&#39;s handling of your billing and Apple ID data is governed by Apple&#39;s Privacy Policy.</li>
+<li><strong>Official Venue Websites:</strong> When you tap <strong>Visit official site</strong> on <strong>Official show details</strong>, Laffro loads the verified HTTPS website of that comedy club inside an in-app web view. Any information you submit on a third-party venue or ticketing website is governed by that venue&#39;s privacy policy.</li>
+<li><strong>Email Reports &amp; Support:</strong> When you tap <strong>Send report email</strong> or <strong>Email support</strong>, iOS opens your chosen mail app with a pre-filled draft addressed to <code>Laffroteam@gmail.com</code> containing the details you chose to include. Email transmission occurs only if you send the message.</li>
+<li><strong>Third-Party AI:</strong> Laffro does <strong>not</strong> integrate third-party AI APIs and sends <strong>no</strong> user data, text prompts, photos, or audio recordings to any third-party AI service.</li>
+</ul>
+<hr>
+<h2>7. Data Retention and Your Deletion Controls</h2>
+<p>You control your data directly inside Laffro:</p>
+<ul>
+<li><strong>Individual Deletion:</strong> Delete individual posts, comments, journal entries, invitation drafts, rehearsal audio takes, or attached photos from their respective screens.</li>
+<li><strong>End Session (<code>Settings → End Session</code>):</strong> Closes your current session and returns to the Welcome screen while keeping your profile, balance, and saved items intact for your return.</li>
+<li><strong>Delete All Data (<code>Settings → Delete All Data</code>):</strong> Permanently removes your profile, custom avatar, saved photos, rehearsal audio, posts, comments, messages, squads, ratings, quote lines, journal entries, invitations, safety overlays, pending notifications, and Mics balance. Built-in venue catalogs and app resources remain ready for a fresh start.</li>
+</ul>
+<hr>
+<h2>8. Children&#39;s Privacy</h2>
+<p>Laffro is intended exclusively for adults <strong>18 years of age and older</strong>. We do not knowingly collect personal information from anyone under 18. If you believe an underage user has provided information or used Laffro, please contact us immediately at <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a> so we can address the issue promptly.</p>
+<hr>
+<h2>9. Changes to This Privacy Policy</h2>
+<p>We may update this Privacy Policy from time to time as Laffro evolves. When we make material changes, we will update the &quot;Last Updated&quot; date at the top of this page. We encourage you to review this page periodically via <strong>Settings → Privacy Policy</strong>.</p>
+<hr>
+<h2>10. Contact Us</h2>
+<p>If you have questions about this Privacy Policy, facial data practices, data deletion, or safety reports, please contact:</p>
+<ul>
+<li><strong>Email:</strong> <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a></li>
+<li><strong>User Support:</strong> <a href="../support/">User Support</a></li>
+<li><strong>Terms of Service:</strong> <a href="../terms/">Terms of Service</a></li>
+</ul>
+</article>
+  </main>
+  <footer>
+    <span>Laffro (Bundle ID: <code>com.laffro.esach</code>)</span>
+    <span>Contact: <a href="mailto:Laffroteam@gmail.com">Laffroteam@gmail.com</a></span>
+  </footer>
+</body>
+</html>
